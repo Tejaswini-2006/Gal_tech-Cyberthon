@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public Dashboard | CivicWatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">CIVIC<span>WATCH</span></a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="report.html">Report Issue</a>
+                <a href="issues.html" class="active">View Issues</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-container">
+        <div class="content-grid">
+
+            <!-- PUBLIC ISSUES -->
+            <section class="issues-feed">
+                <h2>Recent Public Reports</h2>
+                <!-- REQUIRED ID -->
+                <div id="issuesGrid" class="issues-grid"></div>
+            </section>
+
+            <!-- WARD PERFORMANCE -->
+            <aside class="sidebar">
+                <div class="stats-card">
+                    <h3>Ward Performance</h3>
+                    <!-- REQUIRED ID -->
+                    <div id="wardDashboard"></div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- FIREBASE + SCRIPT (MODULE REQUIRED) -->
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
